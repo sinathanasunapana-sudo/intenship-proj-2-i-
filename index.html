@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskBuddy — Smart Task &amp; Productivity Manager</title>
+  <meta
+    name="description"
+    content="TaskBuddy is a modern yellow-and-black task management and productivity platform by Sivakumar S."
+  />
+  <link rel="icon" type="image/jpeg" href="/assets/taskbuddy-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/variables.css?v=2" />
+  <link rel="stylesheet" href="/css/base.css?v=2" />
+  <link rel="stylesheet" href="/css/layout.css?v=2" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Global Loading Overlay -->
+    <div id="global-loader" class="global-loader hidden" aria-hidden="true">
+      <div class="loader-card">
+        <div class="spinner" aria-label="Loading"></div>
+        <p>Loading TaskBuddy...</p>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header id="navbar" class="navbar"></header>
+
+    <!-- Main Dynamic View Container -->
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Modal Root (Task Create/Edit & Delete Confirmation) -->
+    <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script type="module" src="/js/app.js?v=2"></script>
+</body>
+</html>
