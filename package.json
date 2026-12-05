@@ -1,0 +1,23 @@
+{
+  "name": "taskbuddy",
+  "version": "1.0.0",
+  "description": "TaskBuddy - Modern Full-Stack Task Management & Productivity Platform by Sivakumar S",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": [
+    "task-management",
+    "productivity",
+    "taskbuddy",
+    "sqlite",
+    "fullstack"
+  ],
+  "author": "Sivakumar S <sivakumar130207@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

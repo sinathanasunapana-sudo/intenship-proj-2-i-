@@ -1,0 +1,58 @@
+:root {
+  /* Yellow + Black Brand Palette */
+  --yellow-50: #fefce8;
+  --yellow-200: #fef08a;
+  --yellow-300: #fde047;
+  --yellow-400: #facc15;
+  --yellow-500: #eab308;
+  --amber-500: #f59e0b;
+
+  --black-950: #09090c;
+  --black-900: #111116;
+  --black-850: #16161d;
+  --black-800: #1c1c24;
+  --black-700: #272732;
+  --black-600: #383847;
+
+  --white: #ffffff;
+  --text-light: #fafafa;
+  --text-light-muted: #c4c4cf;
+  --text-dark: #09090c;
+  --text-dark-muted: #2e2e38;
+
+  /* Semantic Status Colors */
+  --success: #22c55e;
+  --success-bg: rgba(34, 197, 94, 0.14);
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.14);
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.16);
+  --info: #38bdf8;
+
+  /* Gradients */
+  --bg-yellow-primary: linear-gradient(145deg, #ffe24a 0%, #facc15 52%, #f5b301 100%);
+  --bg-dark-surface: linear-gradient(160deg, #16161d 0%, #0b0b0f 100%);
+  --btn-yellow-gradient: linear-gradient(135deg, #fde047 0%, #facc15 55%, #eab308 100%);
+
+  /* Borders & Shadows */
+  --border-dark-subtle: rgba(250, 204, 21, 0.2);
+  --border-dark-strong: rgba(250, 204, 21, 0.48);
+  --border-yellow-subtle: rgba(9, 9, 12, 0.14);
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.14);
+  --shadow-md: 0 12px 28px -8px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 50px -12px rgba(0, 0, 0, 0.48);
+  --shadow-yellow-glow: 0 10px 25px -6px rgba(250, 204, 21, 0.45);
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --container-max: 1220px;
+  --nav-height: 74px;
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
